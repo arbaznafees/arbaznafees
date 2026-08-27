@@ -20,7 +20,7 @@
 - 🎓 Dual-degree student — **BS in Data Science & Applications, IIT Madras** + **B.Tech CSE (Data Science), GLBITM** — Class of 2028
 - 🏛️ Vice President, **Udyami Cell (GLBCRI)** | Campus Ambassador, **E-Cell IIT Bombay**
 - 🔬 Interests: Agentic AI systems, GNNs & Deep RL, RAG pipelines, and building things end-to-end without heavy frameworks
-- 🏆 Actively competing in hackathons — Smart India Hackathon, Bajaj Aviator Hackathon, Razorpay Buildathon, SAP Hackfest, Accenture Innovation Challenge
+- 🏆 Actively competing in hackathons — Smart India Hackathon, Razorpay Buildathon, SAP Hackfest, Accenture Innovation Challenge
 - 📫 Reach me at **arbaznafeesofficial1@gmail.com**
 
 ---
