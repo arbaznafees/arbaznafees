@@ -49,19 +49,3 @@
 ![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Render](https://img.shields.io/badge/-Render-46E3B7?style=flat-square&logo=render&logoColor=white)
 
-</div>
-
----
-
-### 📌 Pinned Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| 🛰️ **[Debris_Avoidance_System](https://github.com/arbaznafees/Debris_Avoidance_System)** | AI-driven conjunction screening & avoidance system — fetches live TLE data from CelesTrak, propagates orbits with SGP4, and detects close-approach events across satellites, rocket bodies & debris via KD-tree spatial pruning. A physics-based risk score ranks each conjunction, and a Δv grid-search optimizer recommends the minimum-thrust avoidance maneuver, visualized live on a 3D CesiumJS globe | `Python` |
-| 🏛️ **[SabkiAwaaz](https://github.com/arbaznafees/SabkiAwaaz)** | Civic AI grievance RAG platform — citizens report issues, AI classifies & routes them (GDG Bangalore "Build with AI") | `FastAPI` `Next.js` `pgvector` `Gemini` |
-| 🌉 **[Samadhan_Setu](https://github.com/arbaznafees/Samadhan_Setu)** | AI platform where citizens report civic problems with photo/location tags; reports are auto-routed to the right Higher Education Institution, where student-faculty teams build solutions with industry/CSR funding — tracked end-to-end on one government dashboard | `TypeScript` |
-| 📦 **[SupplyBrain](https://github.com/arbaznafees/SupplyBrain)** | Agentic supply chain risk platform with Gemini-powered embeddings & Gradient Boosting risk scoring (Kaya AI Hackathon) | `FastAPI` `Gemini` `React` |
-| ❓ **[smart-faq-platform](https://github.com/arbaznafees/smart-faq-platform)** | RAG-based FAQ system with situation-based navigation, journey dashboards & anonymous question clustering (IIT Ropar/Vicharanashala) | `FastAPI` `Next.js` `pgvector` |
-| 🎓 **[placement_portal](https://github.com/arbaznafees/placement_portal)** | Full-stack placement management platform with RBAC, caching & background jobs (IIT Madras MAD-2) | `Flask` `Vue` `Redis` `Celery` |
-
----
